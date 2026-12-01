@@ -309,8 +309,5 @@ Stock market prices are influenced by several economic and market factors. Histo
 
 This project should not be considered financial or investment advice.
 
-## Author
 
-**Vanapalli Raghavendra**
 
-B.Tech – Artificial Intelligence and Data Science
