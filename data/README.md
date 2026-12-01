@@ -84,7 +84,7 @@ The dataset was obtained from Kaggle.
 
 **Dataset:** Mercedes-Benz Stock Price Dataset
 
-**Dataset URL:** Add the original Kaggle dataset URL here.
+
 
 ## Disclaimer
 
