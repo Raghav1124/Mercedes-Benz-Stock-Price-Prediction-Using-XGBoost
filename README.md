@@ -223,7 +223,7 @@ Select the best-performing train-test ratio based on the lowest testing RMSE.
 ```text
 Mercedes-Stock-Price-Prediction/
 │
-├── ML_TASK_REGRESSION_(2).ipynb
+├── ML_TASK_REGRESSION_.ipynb
 │
 ├── Mercedes_Stock.csv
 │
